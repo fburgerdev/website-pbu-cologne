@@ -1,0 +1,15 @@
+{%- assign nl = site.newsletter -%}
+<form class="newsletter{% if nl.action == '' %} inaktiv{% endif %}"
+      {% if nl.action != '' %}action="{{ nl.action }}" method="post"{% endif %}>
+  <label for="nl-email">E-Mail-Adresse</label>
+  <div class="newsletter-zeile">
+    <input id="nl-email" name="{{ nl.feld_email }}" type="email" autocomplete="email" required
+           placeholder="du@beispiel.de" {% if nl.action == '' %}disabled{% endif %}>
+    <button type="submit" class="knopf" {% if nl.action == '' %}disabled{% endif %}>Eintragen</button>
+  </div>
+  {%- comment -%} Spam-Falle: Menschen sehen das Feld nicht und lassen es leer. {%- endcomment -%}
+  <input class="honig" type="text" name="{{ nl.honeypot }}" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="locale" value="de">
+  <p class="klein">Du bekommst zuerst eine Mail, in der du die Anmeldung bestätigst. Abmelden kannst du dich jederzeit über den Link in jeder Ausgabe. Mehr in der <a href="{{ '/datenschutz/' | relative_url }}">Datenschutzerklärung</a>.</p>
+  {% if nl.action == '' and site.vorschau %}<p class="klein vorschau-hinweis">Vorschau: Das Formular ist noch nicht mit {{ nl.anbieter }} verbunden.</p>{% endif %}
+</form>

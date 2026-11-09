@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- assign verborgen = false -%}
+{%- if page.freigabe == "offen" and site.vorschau != true -%}{%- assign verborgen = true -%}{%- endif -%}
+<article class="wrap beitrag{% if page.freigabe == 'offen' %} offen{% endif %}">
+  <p class="zurueck"><a href="{{ '/neuigkeiten/' | relative_url }}">← Alle Neuigkeiten</a></p>
+  {% if verborgen %}
+    <div class="prosa"><h1>Noch nicht veröffentlicht</h1><p>Dieser Beitrag ist noch nicht freigegeben.</p></div>
+  {% else %}
+  <header class="beitrag-kopf prosa">
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% include datum.html datum=page.date %}</time>{% if page.freigabe == 'offen' %} <span class="marke-offen">Freigabe offen</span>{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.zusammenfassung }}</p>
+  </header>
+  {% include bild.html src=page.bild alt=page.bild_alt hinweis=page.bild_hinweis klasse="beitrag-bild" %}
+  <div class="prosa beitrag-text">
+    {{ content }}
+  </div>
+  <aside class="prosa beitrag-nl">
+    <h2>Neuigkeiten per Mail</h2>
+    <p>Neue Beiträge schicken wir auch als Newsletter.</p>
+    {% include newsletter.html %}
+  </aside>
+  {% endif %}
+</article>

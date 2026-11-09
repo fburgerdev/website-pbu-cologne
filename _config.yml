@@ -1,0 +1,76 @@
+# Plant-Based Universities Köln – Website
+# Alles, was du regelmäßig anpasst, steht in diesem Block.
+
+title: Plant-Based Universities Köln
+kurzname: PBU Köln
+description: >-
+  Wir arbeiten mit dem Kölner Studierendenwerk daran, dass pflanzliches Essen
+  in den Mensen zur einfachen Wahl wird. Studentisch, unabhängig, konstruktiv.
+lang: de_DE
+
+# Vorschau-Modus. Solange true:
+#  - Suchmaschinen werden ausgesperrt (noindex + robots.txt)
+#  - oben steht ein Hinweis-Banner
+#  - Timeline-Einträge und Beiträge mit "freigabe: offen" werden angezeigt, gelb markiert
+# Auf false stellen, sobald PBU die Seite freigegeben hat. Dann verschwindet alles,
+# was noch "freigabe: offen" hat.
+vorschau: true
+
+kontakt:
+  name: Florian Burger
+  email: florian.burger@plantbaseduniversities.org
+  instagram: ""          # z. B. "pbu.koeln" (ohne @). Leer = wird nicht angezeigt.
+
+plenum:
+  wann: Montags, 18 Uhr
+  wo: "[Ort eintragen]"  # z. B. "Raum S12, Seminargebäude, Uni Köln"
+  hinweis: Offen für alle. Keine Anmeldung nötig, komm einfach vorbei.
+
+# Newsletter. Solange "action" leer ist, zeigt die Seite das Formular deaktiviert an.
+# Einrichtung: siehe README.md, Abschnitt "Newsletter".
+newsletter:
+  anbieter: Brevo
+  action: ""               # Formular-URL aus Brevo, z. B. https://xxxx.sibforms.com/serve/MUIF...
+  feld_email: EMAIL        # Feldname, den Brevo für die E-Mail-Adresse erwartet
+  honeypot: email_address_check   # Spam-Falle von Brevo, bleibt leer
+
+# Förderhinweis, den die Uni Köln für das geförderte Projekt verlangt.
+# Logo-Datei (optional) unter assets/img/ ablegen und hier eintragen.
+foerderung:
+  anzeigen: true
+  text: Gefördert durch den Aktionsfonds Nachhaltigkeit der Universität zu Köln 2026
+  logo: ""                 # z. B. /assets/img/nachhaltigkeitsbuero.svg
+
+pbu_international: https://plantbaseduniversities.org
+
+# ---- Technik (selten ändern) ----
+# GitHub Pages Projektseite: https://fburgerdev.github.io/website-pbu-cologne/
+# Mit eigener Domain: url auf die Domain setzen, baseurl auf "" und eine CNAME-Datei anlegen.
+url: https://fburgerdev.github.io
+baseurl: /website-pbu-cologne
+
+permalink: /neuigkeiten/:year/:month/:day/:title/
+timezone: Europe/Berlin
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: seite }
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
+  - werkzeuge

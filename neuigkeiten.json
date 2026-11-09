@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /neuigkeiten.json
+---
+{%- if site.vorschau -%}{%- assign beitraege = site.posts -%}{%- else -%}{%- assign beitraege = site.posts | where_exp: "p", "p.freigabe != 'offen'" -%}{%- endif -%}
+[
+{%- for p in beitraege %}
+  {
+    "titel": {{ p.title | jsonify }},
+    "datum": {{ p.date | date: "%Y-%m-%d" | jsonify }},
+    "url": {{ p.url | absolute_url | jsonify }},
+    "zusammenfassung": {{ p.zusammenfassung | strip | jsonify }},
+    "bild": {% if p.bild and p.bild != "" %}{{ p.bild | absolute_url | jsonify }}{% else %}null{% endif %},
+    "html": {{ p.content | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+]

@@ -1,0 +1,158 @@
+---
+layout: default
+title: Plant-Based Universities Köln
+body_class: start
+---
+{%- if site.vorschau -%}
+  {%- assign stationen = site.data.timeline -%}
+  {%- assign beitraege = site.posts -%}
+{%- else -%}
+  {%- assign stationen = site.data.timeline | where_exp: "s", "s.freigabe != 'offen'" -%}
+  {%- assign beitraege = site.posts | where_exp: "p", "p.freigabe != 'offen'" -%}
+{%- endif -%}
+
+<section class="held">
+  <div class="wrap held-innen">
+  <div>
+    <p class="dachzeile">Plant-Based Universities Köln</p>
+    <h1>Pflanzlich essen soll die <span class="marker">einfache Wahl</span> sein, nicht die Willensfrage.</h1>
+    <p class="lede">Wir sind Studierende in Köln und arbeiten mit dem Kölner Studierendenwerk daran, dass die Mensen vollständig pflanzlich werden. Nicht mit Appellen an Einzelne, sondern dort, wo jeden Tag entschieden wird, was auf den Tellern landet.</p>
+    <div class="held-aktionen">
+      <a class="knopf" href="#bisher">Was wir bisher gemacht haben</a>
+      <a class="knopf-leise" href="#mitmachen">Mitmachen</a>
+    </div>
+  </div>
+  <aside class="auf-einen-blick" aria-label="Auf einen Blick">
+    <p class="dachzeile">Auf einen Blick</p>
+    <dl>
+      <dt>Kooperationspartner des KStW</dt>
+      <dd>Offiziell seit Oktober 2026, mit dem Kölner Studierendenwerk</dd>
+      <dt>Rückhalt der Studierenden</dt>
+      <dd>Einstimmiger Beschluss des Studierendenparlaments der TH Köln</dd>
+      <dt>Über Köln hinaus</dt>
+      <dd>Verkostung mit den Studierendenwerken in NRW im Dezember 2026</dd>
+      <dt>Plenum jede Woche</dt>
+      <dd>{{ site.plenum.wann }}, offen für alle</dd>
+    </dl>
+  </aside>
+  </div>
+</section>
+
+<section class="wrap abschnitt" id="ansatz">
+  <header class="abschnitt-kopf">
+    <p class="dachzeile">Unser Ansatz</p>
+    <h2>Wer das Angebot ändert, ändert das Verhalten</h2>
+  </header>
+  <div class="drei">
+    <div>
+      <h3>Strukturen statt Appelle</h3>
+      <p>Die meisten Menschen essen, was da ist. Wer jeden Tag in der Mensa isst, wählt zwischen den Gerichten, die es gibt. Ist pflanzlich der Standard, wird die gute Wahl zur einfachen. Dafür muss sich die Institution ändern, nicht jeder Mensch einzeln.</p>
+    </div>
+    <div>
+      <h3>Warum Studierendenwerke</h3>
+      <p>Studierendenwerke kochen jeden Tag für sehr viele Menschen, sind gemeinnützig und gehören zu den fortschrittlichsten Großküchen im Land. Sie sind eng miteinander vernetzt: Was in Köln funktioniert, kann in NRW und bundesweit Schule machen.</p>
+    </div>
+    <div>
+      <h3>Mit der Institution, nicht gegen sie</h3>
+      <p>Wir haben keine Unterschriften gesammelt und keinen Druck von außen gemacht. Wir arbeiten als offizieller Kooperationspartner mit dem Kölner Studierendenwerk: mit der Perspektive der Studierenden, mit Kontakten zu Herstellern und Initiativen und mit Zeit für die Umsetzung.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bisher" id="bisher">
+  <div class="wrap abschnitt">
+    <header class="abschnitt-kopf">
+      <p class="dachzeile">Bisher</p>
+      <h2>Was wir bisher gemacht haben</h2>
+    </header>
+    <ol class="zeitleiste">
+      {% for s in stationen %}
+      <li class="station{% if s.freigabe == 'offen' %} offen{% endif %}{% if s.kommend %} kommend{% endif %}">
+        <div class="station-datum">
+          <time datetime="{{ s.datum | date: '%Y-%m-%d' }}">{% include datum.html datum=s.datum nur_monat=s.nur_monat %}</time>
+          {% if s.kommend %}<span class="marke-kommend">Demnächst</span>{% endif %}
+        </div>
+        <div class="station-karte">
+          {% include bild.html src=s.bild alt=s.bild_alt hinweis=s.bild_hinweis klasse="station-bild" %}
+          <div class="station-text">
+            {% if s.freigabe == 'offen' %}<span class="marke-offen">Freigabe offen</span>{% endif %}
+            <h3>{{ s.titel }}</h3>
+            <p>{{ s.text }}</p>
+            {% if s.beitrag %}<p class="weiter"><a href="{{ s.beitrag | relative_url }}">Mehr dazu</a></p>{% endif %}
+          </div>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="wrap abschnitt" id="neuigkeiten">
+  <header class="abschnitt-kopf abschnitt-kopf-zeile">
+    <div>
+      <p class="dachzeile">Neuigkeiten</p>
+      <h2>Aus der Arbeit</h2>
+    </div>
+    <a class="knopf-leise" href="{{ '/neuigkeiten/' | relative_url }}">Alle Neuigkeiten</a>
+  </header>
+  {% if beitraege.size == 0 %}
+    <p>Bald gibt es hier die ersten Beiträge.</p>
+  {% else %}
+  <div class="karten">
+    {% for p in beitraege limit: 3 %}{% include beitrag-karte.html beitrag=p %}{% endfor %}
+  </div>
+  {% endif %}
+</section>
+
+<section class="partner" id="partner">
+  <div class="wrap abschnitt">
+    <header class="abschnitt-kopf">
+      <p class="dachzeile">Für Partner</p>
+      <h2>Für Studierendenwerke, Hochschulen und Organisationen</h2>
+      <p class="lede">Wir verstehen uns als Bindeglied zwischen Hochschulgastronomie, Studierenden, Herstellern und Initiativen. Unabhängig, kostenlos und ohne ein Produkt oder eine Organisation zu vertreten.</p>
+    </header>
+    <div class="drei">
+      <div>
+        <h3>Die Stimme der Studierenden</h3>
+        <p>Wir bringen ein, was Studierende sich wünschen und was sie überzeugt, und holen Rückhalt in den Studierendenvertretungen, zum Beispiel über Anträge in den Studierendenparlamenten.</p>
+      </div>
+      <div>
+        <h3>Verbindungen in den Markt</h3>
+        <p>Wir kennen Hersteller pflanzlicher Produkte, Initiativen und andere Studierendenwerke und bringen sie zusammen, etwa bei Verkostungen für Gastronomieleitungen.</p>
+      </div>
+      <div>
+        <h3>Begleitung vor Ort</h3>
+        <p>Bei einer Umstellung unterstützen wir dort, wo Studierende etwas beitragen können: bei Aktionen in der Mensa, bei der Kommunikation und im Gespräch mit den Gästen.</p>
+      </div>
+    </div>
+    <div class="partner-kontakt">
+      <p class="klein">Partner</p>
+      <p class="partner-name">Kölner Studierendenwerk <span>Kooperationspartner seit Oktober 2026</span></p>
+      <p>Ansprechpartner: {{ site.kontakt.name }}, <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap abschnitt" id="mitmachen">
+  <header class="abschnitt-kopf">
+    <p class="dachzeile">Mitmachen</p>
+    <h2>Für Studierende, die in Systemen denken</h2>
+  </header>
+  <div class="zwei">
+    <div class="prosa">
+      <p>Bei uns geht es weniger um Infostände als um die Frage, wie sich eine Institution verändert. Wer entscheidet in einem Studierendenwerk? Welche Gremien müssen zustimmen? Was überzeugt eine Geschäftsführung, was eine Küchenleitung, was die Studierenden, die jeden Tag in der Mensa essen?</p>
+      <p>Wenn dich solche Fragen reizen und du lieber an einem Hebel ziehst als an vielen kleinen, komm vorbei. Du musst nicht vegan sein und nichts mitbringen außer Interesse.</p>
+      <div class="plenum">
+        <p class="klein">Plenum</p>
+        <p class="plenum-wann">{{ site.plenum.wann }}</p>
+        <p>{{ site.plenum.wo }}</p>
+        <p class="klein">{{ site.plenum.hinweis }}</p>
+      </div>
+    </div>
+    <div class="nl-kasten" id="newsletter">
+      <h3>Newsletter</h3>
+      <p>Was wir erreicht haben, was als Nächstes ansteht und wo wir Unterstützung brauchen. Direkt in dein Postfach.</p>
+      {% include newsletter.html %}
+    </div>
+  </div>
+</section>

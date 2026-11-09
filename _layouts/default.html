@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if site.vorschau or page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+{%- if page.freigabe == "offen" and site.vorschau != true -%}<title>{{ site.title }}</title><meta name="robots" content="noindex">{%- else -%}{% seo %}{%- endif -%}
+<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.kurzname }} – Neuigkeiten" href="{{ '/feed.xml' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body class="{{ page.body_class }}">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+{% if site.vorschau %}
+<div class="vorschau-banner" role="note">
+  <div class="wrap"><strong>Vorschau, nicht öffentlich.</strong> Gelb markierte Einträge sind noch nicht freigegeben und verschwinden, sobald <code>vorschau: false</code> gesetzt ist.</div>
+</div>
+{% endif %}
+{% include kopf.html %}
+<main id="inhalt">
+{{ content }}
+</main>
+{% include fuss.html %}
+</body>
+</html>

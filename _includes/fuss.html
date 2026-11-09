@@ -1,0 +1,22 @@
+<footer class="fuss">
+  <div class="wrap fuss-innen">
+    <div class="fuss-marke">
+      <img src="{{ '/assets/img/pbu-pfeil.svg' | relative_url }}" alt="" width="22" height="33">
+      <p><strong>{{ site.title }}</strong><br>
+      Eine Ortsgruppe von <a href="{{ site.pbu_international }}">Plant-Based Universities</a>.</p>
+    </div>
+    <ul class="fuss-links">
+      <li><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></li>
+      {% if site.kontakt.instagram != "" %}<li><a href="https://www.instagram.com/{{ site.kontakt.instagram }}/">Instagram</a></li>{% endif %}
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS-Feed</a></li>
+      <li><a href="{{ '/impressum/' | relative_url }}">Impressum</a></li>
+      <li><a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a></li>
+    </ul>
+  </div>
+  {% if site.foerderung.anzeigen %}
+  <div class="wrap"><div class="foerderung">
+    {% if site.foerderung.logo != "" %}<img src="{{ site.foerderung.logo | relative_url }}" alt="Nachhaltigkeitsbüro der Universität zu Köln" height="40">{% endif %}
+    <p>{{ site.foerderung.text }}</p>
+  </div></div>
+  {% endif %}
+</footer>

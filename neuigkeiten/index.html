@@ -1,0 +1,27 @@
+---
+layout: default
+title: Neuigkeiten
+description: Was bei Plant-Based Universities Köln passiert. Die Beiträge erscheinen auch als Newsletter.
+---
+{%- if site.vorschau -%}{%- assign beitraege = site.posts -%}{%- else -%}{%- assign beitraege = site.posts | where_exp: "p", "p.freigabe != 'offen'" -%}{%- endif -%}
+<section class="wrap abschnitt">
+  <header class="abschnitt-kopf">
+    <p class="dachzeile">Neuigkeiten</p>
+    <h1>Was bei uns passiert</h1>
+    <p class="lede">Hier erscheinen unsere Beiträge zuerst. Dieselben Beiträge verschicken wir als Newsletter. <a href="{{ '/feed.xml' | relative_url }}">RSS-Feed</a></p>
+  </header>
+  {% if beitraege.size == 0 %}
+    <p>Noch keine Beiträge.</p>
+  {% else %}
+  <div class="karten">
+    {% for p in beitraege %}{% include beitrag-karte.html beitrag=p %}{% endfor %}
+  </div>
+  {% endif %}
+</section>
+<section class="wrap abschnitt nl-block" id="newsletter">
+  <div class="prosa">
+    <h2>Newsletter</h2>
+    <p>Neue Beiträge direkt in dein Postfach.</p>
+    {% include newsletter.html %}
+  </div>
+</section>
