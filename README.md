@@ -26,6 +26,11 @@ Live (once Pages is on): https://fburgerdev.github.io/website-pbu-cologne/
 - a banner at the top says the page is a preview
 - timeline entries and posts with `freigabe: offen` are shown with a yellow frame
 
+Two more switches below it, both only for screenshots and showing the site to someone:
+
+- `markierungen: false` hides the banner, the yellow frames and the "Freigabe offen" tags. Everything stays visible and stays out of search engines. Set it back to `true` to see what is still unapproved.
+- `platzhalter: false` hides photo slots that have no photo yet instead of showing a labelled placeholder.
+
 Every entry that touches the KStW is `freigabe: offen` until the KStW has seen it. Set an entry to `freigabe: ja` once it is cleared. When PBU has approved the site, set `vorschau: false`: everything still `offen` disappears from the page, the feed and `neuigkeiten.json`.
 
 No target years, roadmap details or internal KStW numbers go on the site.
@@ -86,6 +91,8 @@ If you would rather keep it as simple as the hub: Formspree also works (it only 
 The Aktionsfonds Nachhaltigkeit requires its line and the Nachhaltigkeitsbüro logo on communication about the funded project. The line is in the footer (`foerderung:` in `_config.yml`). The logo: put the file in `assets/img/` and set `foerderung: logo:`.
 
 ## Hosting
+
+Switch the site off: Settings → Pages → "Unpublish site" (or Source: None). Switch it on again the same way, `main` / `/ (root)`.
 
 GitHub Pages from the `main` branch, root folder: Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
 

@@ -12,6 +12,8 @@ The site is in German. README.md explains the structure; this file is how to wri
 ## Confidentiality
 
 - Never mention target years (e.g. 2031), roadmap details, internal KStW numbers or what was said in KStW meetings.
+- About meetings with the KStW, say what we brought, never what the KStW said or how it reacted.
+- Our goal (fully plant-based Mensen) is stated as ours. The partnership is a separate fact; never write that the KStW is working towards 100%.
 - Anything about the KStW starts as `freigabe: offen`. Only Florian sets `freigabe: ja`.
 - Only the KStW is called a partner. Other organisations may be named as co-hosts of an event, never as partners.
 

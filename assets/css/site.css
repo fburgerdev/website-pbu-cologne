@@ -54,6 +54,9 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 .vorschau-banner code { background: rgba(255,255,255,.12); }
 .marke-offen { display: inline-block; font-family: var(--sans); font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; background: var(--pbu-gelb); color: var(--tinte); padding: 2px 7px; border-radius: 3px; vertical-align: middle; }
 .offen .station-karte, .karte.offen { box-shadow: inset 0 0 0 3px var(--pbu-gelb); }
+.ohne-markierung .marke-offen, .ohne-markierung .vorschau-hinweis { display: none; }
+.ohne-markierung .offen .station-karte, .ohne-markierung .karte.offen { box-shadow: none; }
+.ohne-markierung .beitrag.offen .beitrag-kopf { border-left: 0; padding-left: 0; }
 .vorschau-hinweis { color: var(--tinte); background: var(--gelb-weich); padding: 6px 10px; border-radius: 4px; display: inline-block; }
 
 /* Kopf */
@@ -115,6 +118,7 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 .station-datum time { display: block; }
 .marke-kommend { display: inline-block; margin-top: 6px; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; border: 1.5px solid var(--tinte); border-radius: 3px; padding: 1px 6px; }
 .station-karte { background: var(--papier-hell); border-radius: 6px; overflow: hidden; display: grid; grid-template-columns: 240px minmax(0, 1fr); margin-left: 12px; }
+.station-karte.ohne-bild { grid-template-columns: minmax(0, 1fr); }
 .station-bild { width: 100%; height: 100%; min-height: 180px; }
 .station-text { padding: 20px 24px 18px; }
 .station-text h3 { margin-top: 4px; }
