@@ -19,7 +19,7 @@ Wir bringen dabei die Perspektive der Studierenden ein: Was wünschen sie sich, 
 
 ## Wie wir arbeiten
 
-Wir sind keine Gruppe, die von außen Druck macht. Wir haben keine Unterschriften gesammelt und keine Kampagne gegen das Studierendenwerk geführt. Wir haben von Anfang an das Gespräch gesucht, zugehört und gemeinsam nach Wegen gesucht. Die Kooperation ist das Ergebnis davon.
+Wir sind keine Gruppe, die von außen Druck macht. Wir haben von Anfang an das Gespräch mit dem Studierendenwerk gesucht, zugehört und gemeinsam nach Wegen gesucht. Die Kooperation ist das Ergebnis davon.
 
 ## Wie es weitergeht
 

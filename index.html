@@ -16,7 +16,7 @@ body_class: start
   <div>
     <p class="dachzeile">Plant-Based Universities Köln</p>
     <h1>Pflanzlich essen soll die <span class="marker">einfache Wahl</span> sein, nicht die Willensfrage.</h1>
-    <p class="lede">Wir sind Studierende in Köln und arbeiten mit dem Kölner Studierendenwerk daran, dass die Mensen vollständig pflanzlich werden. Nicht mit Appellen an Einzelne, sondern dort, wo jeden Tag entschieden wird, was auf den Tellern landet.</p>
+    <p class="lede">Wir sind Studierende in Köln und setzen uns für vollständig pflanzliche Mensen ein. Nicht mit Appellen an Einzelne, sondern dort, wo jeden Tag entschieden wird, was auf den Tellern landet. Seit Oktober 2026 sind wir offizieller Kooperationspartner des Kölner Studierendenwerks.</p>
     <div class="held-aktionen">
       <a class="knopf" href="#bisher">Was wir bisher gemacht haben</a>
       <a class="knopf-leise" href="#mitmachen">Mitmachen</a>
@@ -54,7 +54,7 @@ body_class: start
     </div>
     <div>
       <h3>Mit der Institution, nicht gegen sie</h3>
-      <p>Wir haben keine Unterschriften gesammelt und keinen Druck von außen gemacht. Wir arbeiten als offizieller Kooperationspartner mit dem Kölner Studierendenwerk: mit der Perspektive der Studierenden, mit Kontakten zu Herstellern und Initiativen und mit Zeit für die Umsetzung.</p>
+      <p>Wir setzen auf Zusammenarbeit statt auf Druck von außen. Wir arbeiten als offizieller Kooperationspartner mit dem Kölner Studierendenwerk: mit der Perspektive der Studierenden, mit Kontakten zu Herstellern und Initiativen und mit Zeit für die Umsetzung.</p>
     </div>
   </div>
 </section>
@@ -72,7 +72,7 @@ body_class: start
           <time datetime="{{ s.datum | date: '%Y-%m-%d' }}">{% include datum.html datum=s.datum nur_monat=s.nur_monat %}</time>
           {% if s.kommend %}<span class="marke-kommend">Demnächst</span>{% endif %}
         </div>
-        <div class="station-karte">
+        <div class="station-karte{% if site.platzhalter == false %}{% unless s.bild and s.bild != "" %} ohne-bild{% endunless %}{% endif %}">
           {% include bild.html src=s.bild alt=s.bild_alt hinweis=s.bild_hinweis klasse="station-bild" %}
           <div class="station-text">
             {% if s.freigabe == 'offen' %}<span class="marke-offen">Freigabe offen</span>{% endif %}
@@ -145,7 +145,7 @@ body_class: start
       <div class="plenum">
         <p class="klein">Plenum</p>
         <p class="plenum-wann">{{ site.plenum.wann }}</p>
-        <p>{{ site.plenum.wo }}</p>
+        {% if site.plenum.wo and site.plenum.wo != "" %}<p>{{ site.plenum.wo }}</p>{% endif %}
         <p class="klein">{{ site.plenum.hinweis }}</p>
       </div>
     </div>
