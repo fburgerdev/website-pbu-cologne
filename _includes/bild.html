@@ -1,10 +1,12 @@
 {%- comment -%}
   Zeigt ein Foto oder, solange keins da ist, einen beschrifteten Platzhalter.
-  Parameter: src, alt, hinweis (was auf dem Foto sein soll), klasse
+  Parameter: src, alt, hinweis (was auf dem Foto sein soll), klasse, motiv (Emoji, wenn es kein Foto gibt)
   Mit "platzhalter: false" in _config.yml wird ohne Foto gar nichts ausgegeben.
 {%- endcomment -%}
 {%- if include.src and include.src != "" -%}
 <figure class="bild {{ include.klasse }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy"></figure>
+{%- elsif include.motiv and include.motiv != "" -%}
+<figure class="bild motiv {{ include.klasse }}" aria-hidden="true"><span>{{ include.motiv }}</span></figure>
 {%- elsif site.platzhalter != false -%}
 <figure class="bild platzhalter {{ include.klasse }}" role="img" aria-label="Platzhalter für ein Foto">
   <img class="platzhalter-pfeil" src="{{ '/assets/img/pbu-pfeil.svg' | relative_url }}" alt="">

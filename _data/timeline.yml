@@ -10,6 +10,7 @@
 #   bild:         Pfad zum Foto, z. B. /assets/img/timeline/2026-07-16.jpg (leer = Platzhalter)
 #   bild_alt:     Bildbeschreibung für Screenreader
 #   bild_hinweis: was auf das Foto soll (nur für den Platzhalter)
+#   motiv:        Emoji auf einer gelben Kachel, solange es kein Foto gibt (z. B. "🤝")
 #   beitrag:      optional, Link zu einem Beitrag unter Neuigkeiten
 #   freigabe:     ja | offen. "offen" = noch nicht mit dem KStW (bzw. den Beteiligten) abgestimmt.
 #                 Wird nur im Vorschau-Modus angezeigt.
@@ -20,12 +21,32 @@
   nur_monat: true
   titel: PBU Köln startet
   text: >-
-    Eine Handvoll Studierender gründet die Kölner Gruppe von Plant-Based Universities.
-    Von Anfang an suchen wir das Gespräch mit dem Kölner Studierendenwerk, das die
-    Mensen betreibt.
-  bild: ""
-  bild_alt: ""
-  bild_hinweis: Gruppenfoto aus den ersten Wochen
+    Eine Handvoll Studierender gründet die Kölner Gruppe von Plant-Based Universities
+    und startet mit einem Auftakttraining. Von Anfang an suchen wir das Gespräch mit dem
+    Kölner Studierendenwerk, das die Mensen betreibt.
+  bild: /assets/img/timeline/2025-10-auftakttraining.jpg
+  bild_alt: Sechs von uns beim Auftakttraining in einer Bibliothek, mit Flyern anderer Kampagnen
+  freigabe: ja
+
+- datum: 2025-12-01
+  nur_monat: true
+  titel: Kostenlose Waffeln auf dem Nachhaltigkeits-Weihnachtsmarkt
+  text: >-
+    An unserem Stand verschenken wir pflanzliche Waffeln und kommen so mit vielen
+    Studierenden ins Gespräch über das Essen in der Mensa.
+  bild: /assets/img/timeline/2025-12-waffeln.jpg
+  bild_alt: Drei von uns am Waffelstand mit dem gelben Banner von Plant-Based Universities
+  freigabe: ja
+
+- datum: 2026-05-01
+  nur_monat: true
+  titel: Infoabend mit Plant-Based Universities
+  text: >-
+    Bei einem offenen Abend mit einem Gast von Plant-Based Universities stellen wir die
+    internationale Bewegung vor: Studierende, die an Hochschulen in ganz Europa für
+    pflanzliche Mensen arbeiten. Danach geht es darum, wie das in Köln aussehen kann.
+  bild: /assets/img/timeline/2026-05-infoabend.jpg
+  bild_alt: Vortrag im Hörsaal vor vollen Reihen, auf der Leinwand die Bilanz von Plant-Based Universities
   freigabe: ja
 
 - datum: 2026-07-16
@@ -34,9 +55,8 @@
     Im Verwaltungsrat, dem Gremium, in dem Hochschulen, Studierende und Beschäftigte
     zusammensitzen, stellen wir vor, warum eine pflanzliche Hochschulgastronomie
     sinnvoll ist und was andere Studierendenwerke schon zeigen.
-  bild: ""
-  bild_alt: ""
-  bild_hinweis: Foto vom Tag der Sitzung (z. B. das Team vor dem Gebäude)
+  bild: /assets/img/timeline/2026-07-16-kstw.jpg
+  bild_alt: Drei von uns vor dem Schild des Kölner Studierendenwerks
   freigabe: offen
 
 - datum: 2026-09-09
@@ -45,9 +65,8 @@
     Unser CO₂-Teller: Besucherinnen und Besucher stellen sich aus Karten ein Mittagessen
     zusammen, legen es auf die Waage und sehen, wie viel CO₂ es verursacht, gemessen an
     dem, was pro Mahlzeit in einem klimaverträglichen Ernährungssystem drin ist.
-  bild: ""
-  bild_alt: ""
-  bild_hinweis: Der CO₂-Teller mit Waage und Essenskarten
+  bild: /assets/img/timeline/2026-09-09-nachhaltigkeitstage.jpg
+  bild_alt: Unser Stand mit Teller, Waage und Essenskarten, ein Besucher im Gespräch
   freigabe: ja
 
 - datum: 2026-10-08
@@ -59,6 +78,7 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto aus der Sitzung oder vom Antrag
+  motiv: "🗳️"
   freigabe: ja
 
 - datum: 2026-10-22
@@ -70,6 +90,7 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Grafik oder Foto zum Projekt
+  motiv: "🌱"
   freigabe: ja
 
 - datum: 2026-10-22
@@ -81,6 +102,7 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto vom Kochkurs
+  motiv: "🥕"
   freigabe: ja
 
 - datum: 2026-10-26
@@ -92,6 +114,7 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto der unterschriebenen Erklärung oder gemeinsames Foto
+  motiv: "🤝"
   beitrag: /neuigkeiten/2026/10/27/kooperation-koelner-studierendenwerk/
   freigabe: offen
 
@@ -105,5 +128,6 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto von der Verkostung (nach dem 4. Dezember)
+  motiv: "🍽️"
   beitrag: /neuigkeiten/2026/11/10/verkostung-studierendenwerke-nrw/
   freigabe: offen
