@@ -1,10 +1,27 @@
-# Fotos in der Bilderreihe unter "Mitmachen": wie es bei uns aussieht.
-# Sie stehen rechts unter dem Newsletter, zwei nebeneinander. Felder: bild, alt (für Screenreader), text (Bildunterschrift).
+# Galerie "So sieht es bei uns aus" unter "Mitmachen". Drei Fotos pro Reihe, älteste zuerst.
+# Felder: bild, alt (für Screenreader), text (Bildunterschrift).
+# Die Timeline zeigt keine Fotos, nur Symbole; Fotos stehen hier und in den Beiträgen.
 
-- bild: /assets/img/mitmachen/strategie-treffen.jpg
-  alt: Vier von uns beim Strategie-Treffen in einer Wohnung, mit Laptop, Spielkarten und Pizza
-  text: Strategie-Treffen im Sommer 2026
+- bild: /assets/img/timeline/2025-10-auftakttraining.jpg
+  alt: Sechs von uns beim Auftakttraining in einer Bibliothek, mit Flyern anderer Kampagnen
+  text: Auftakttraining, Oktober 2025
+
+- bild: /assets/img/timeline/2025-12-waffeln.jpg
+  alt: Drei von uns am Waffelstand mit dem gelben Banner von Plant-Based Universities
+  text: Waffelstand auf dem Nachhaltigkeits-Weihnachtsmarkt, Dezember 2025
 
 - bild: /assets/img/mitmachen/plaetzchen-backen.jpg
   alt: Gruppe beim Plätzchenbacken in einer Küche
-  text: Plätzchen backen im Dezember 2025
+  text: Plätzchen backen, Dezember 2025
+
+- bild: /assets/img/timeline/2026-05-infoabend.jpg
+  alt: Vortrag im Hörsaal vor vollen Reihen, auf der Leinwand die Bilanz von Plant-Based Universities
+  text: Infoabend, Mai 2026
+
+- bild: /assets/img/mitmachen/strategie-treffen.jpg
+  alt: Vier von uns beim Strategie-Treffen in einer Wohnung, mit Laptop, Spielkarten und Pizza
+  text: Strategie-Treffen, Sommer 2026
+
+- bild: /assets/img/timeline/2026-09-09-nachhaltigkeitstage.jpg
+  alt: Unser Stand mit Teller, Waage und Essenskarten, ein Besucher im Gespräch
+  text: CO₂-Teller bei den Nachhaltigkeitstagen, September 2026
