@@ -70,13 +70,14 @@ body_class: start
       {%- assign hat_bild = false -%}
       {%- if s.bild and s.bild != "" -%}{%- assign hat_bild = true -%}{%- endif -%}
       {%- if s.motiv and s.motiv != "" -%}{%- assign hat_bild = true -%}{%- endif -%}
+      {%- if s.logo and s.logo != "" -%}{%- assign hat_bild = true -%}{%- endif -%}
       <li class="station{% if s.freigabe == 'offen' %} offen{% endif %}{% if s.kommend %} kommend{% endif %}">
         <div class="station-datum">
           <time datetime="{{ s.datum | date: '%Y-%m-%d' }}">{% include datum.html datum=s.datum nur_monat=s.nur_monat %}</time>
           {% if s.kommend %}<span class="marke-kommend">Demnächst</span>{% endif %}
         </div>
         <div class="station-karte{% if site.platzhalter == false and hat_bild == false %} ohne-bild{% endif %}">
-          {% include bild.html src=s.bild alt=s.bild_alt hinweis=s.bild_hinweis motiv=s.motiv motiv_bild=s.motiv_bild klasse="station-bild" %}
+          {% include bild.html src=s.bild alt=s.bild_alt hinweis=s.bild_hinweis motiv=s.motiv motiv_bild=s.motiv_bild logo=s.logo klasse="station-bild" %}
           <div class="station-text">
             {% if s.freigabe == 'offen' %}<span class="marke-offen">Freigabe offen</span>{% endif %}
             <h3>{{ s.titel }}</h3>

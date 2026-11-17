@@ -49,7 +49,7 @@ newsletter:
 foerderung:
   anzeigen: true
   text: Gefördert durch den Aktionsfonds Nachhaltigkeit der Universität zu Köln 2026
-  logo: ""                 # z. B. /assets/img/nachhaltigkeitsbuero.svg
+  logo: /assets/img/nachhaltigkeitsbuero-uzk.png   # aus dem Infoblatt des Nachhaltigkeitsbüros
 
 pbu_international: https://plantbaseduniversities.org
 

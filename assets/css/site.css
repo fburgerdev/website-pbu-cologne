@@ -153,6 +153,8 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 .bild { margin: 0; overflow: hidden; background: var(--papier-tief); }
 .bild img { width: 100%; height: 100%; object-fit: cover; }
 .motiv { display: flex; align-items: center; justify-content: center; background-size: cover; background-position: center; background-color: var(--papier-tief); }
+.logo-kachel { display: flex; align-items: center; justify-content: center; background: var(--papier-hell); border-right: 1px solid var(--linie); }
+.logo-kachel img { width: auto !important; height: auto !important; max-width: 70%; max-height: 56px; object-fit: contain; }
 .motiv-icon { display: flex; align-items: center; justify-content: center; width: 76px; height: 76px; border-radius: 50%; background: rgba(255,255,255,.88); color: var(--tinte); box-shadow: 0 2px 14px rgba(31,31,29,.12); }
 .motiv-icon svg { width: 36px; height: 36px; }
 .platzhalter { position: relative; display: flex; align-items: flex-end; background:
@@ -220,10 +222,17 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 .fuss-marke strong { color: var(--tinte); }
 .fuss-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .fuss-links a { color: var(--tinte-weich); }
-.foerderung { display: flex; align-items: center; gap: 14px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--linie); }
+.foerderung { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--linie); }
 .foerderung p { margin: 0; font-size: .85rem; color: var(--tinte-weich); }
 
 @media (max-width: 640px) {
   .kopf-innen { padding-top: 14px; padding-bottom: 14px; }
   .nav { gap: 4px 16px; font-size: .9rem; }
 }
+
+/* Timeline-Bilder: Fotos leicht zurückgenommen, Kacheln aufgehellt, PBU-Pfeil als gemeinsames Zeichen */
+.station-bild { position: relative; background-color: var(--papier); }
+.station-bild > img { opacity: .86; filter: saturate(.9); }
+.station-bild.motiv::before { content: ""; position: absolute; inset: 0; background: rgba(247,245,239,.32); }
+.station-bild.motiv .motiv-icon { position: relative; }
+.station-bild:not(.logo-kachel)::after { content: ""; position: absolute; left: 12px; bottom: 12px; width: 18px; height: 26px; background: url("{{ '/assets/img/pbu-pfeil.svg' | relative_url }}") no-repeat center / contain; filter: drop-shadow(0 1px 2px rgba(31,31,29,.35)); }

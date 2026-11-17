@@ -12,6 +12,7 @@
 #   bild_hinweis: was auf das Foto soll (nur für den Platzhalter)
 #   motiv:        Icon, solange es kein Foto gibt: abstimmung, spross, kochtopf, handschlag, besteck
 #                 (weitere als SVG in _includes/icons/ ablegen)
+#   logo:         Logo auf weißer Kachel statt Foto (z. B. eines Förderers)
 #   motiv_bild:   weichgezeichneter Hintergrund dazu: banner, hoersaal, kstw, waffelstand, wiese
 #   beitrag:      optional, Link zu einem Beitrag unter Neuigkeiten
 #   freigabe:     ja | offen. "offen" = noch nicht mit dem KStW (bzw. den Beteiligten) abgestimmt.
@@ -91,10 +92,8 @@
     aus ihrem Aktionsfonds Nachhaltigkeit. Damit können wir Veranstaltungen und
     Verkostungen für Studierendenwerke in ganz NRW organisieren.
   bild: ""
-  bild_alt: ""
-  bild_hinweis: Grafik oder Foto zum Projekt
-  motiv: spross
-  motiv_bild: wiese
+  bild_alt: Logo des Nachhaltigkeitsbüros der Universität zu Köln
+  logo: /assets/img/nachhaltigkeitsbuero-uzk.png
   freigabe: ja
 
 - datum: 2026-10-22
