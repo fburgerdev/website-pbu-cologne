@@ -27,8 +27,9 @@
     Eine Handvoll Studierender gründet die Kölner Gruppe von Plant-Based Universities
     und startet mit einem Auftakttraining. Von Anfang an suchen wir das Gespräch mit dem
     Kölner Studierendenwerk, das die Mensen betreibt.
-  bild: /assets/img/timeline/2025-10-auftakttraining.jpg
-  bild_alt: Sechs von uns beim Auftakttraining in einer Bibliothek, mit Flyern anderer Kampagnen
+  bild: ""
+  motiv: flagge
+  motiv_bild: banner
   freigabe: ja
 
 - datum: 2025-12-01
@@ -37,8 +38,9 @@
   text: >-
     An unserem Stand verschenken wir pflanzliche Waffeln und kommen so mit vielen
     Studierenden ins Gespräch über das Essen in der Mensa.
-  bild: /assets/img/timeline/2025-12-waffeln.jpg
-  bild_alt: Drei von uns am Waffelstand mit dem gelben Banner von Plant-Based Universities
+  bild: ""
+  motiv: keks
+  motiv_bild: waffelstand
   freigabe: ja
 
 - datum: 2026-05-01
@@ -48,8 +50,9 @@
     Bei einem offenen Abend mit einem Gast von Plant-Based Universities stellen wir die
     internationale Bewegung vor: Studierende, die an Hochschulen in ganz Europa für
     pflanzliche Mensen arbeiten. Danach geht es darum, wie das in Köln aussehen kann.
-  bild: /assets/img/timeline/2026-05-infoabend.jpg
-  bild_alt: Vortrag im Hörsaal vor vollen Reihen, auf der Leinwand die Bilanz von Plant-Based Universities
+  bild: ""
+  motiv: praesentation
+  motiv_bild: hoersaal
   freigabe: ja
 
 - datum: 2026-07-16
@@ -58,8 +61,9 @@
     Im Verwaltungsrat, dem Gremium, in dem Hochschulen, Studierende und Beschäftigte
     zusammensitzen, stellen wir vor, warum eine pflanzliche Hochschulgastronomie
     sinnvoll ist und was andere Studierendenwerke schon zeigen.
-  bild: /assets/img/timeline/2026-07-16-kstw.jpg
-  bild_alt: Drei von uns vor dem Schild des Kölner Studierendenwerks
+  bild: ""
+  motiv: gebaeude
+  motiv_bild: kstw
   freigabe: offen
 
 - datum: 2026-09-09
@@ -68,8 +72,9 @@
     Unser CO₂-Teller: Besucherinnen und Besucher stellen sich aus Karten ein Mittagessen
     zusammen, legen es auf die Waage und sehen, wie viel CO₂ es verursacht, gemessen an
     dem, was pro Mahlzeit in einem klimaverträglichen Ernährungssystem drin ist.
-  bild: /assets/img/timeline/2026-09-09-nachhaltigkeitstage.jpg
-  bild_alt: Unser Stand mit Teller, Waage und Essenskarten, ein Besucher im Gespräch
+  bild: ""
+  motiv: waage
+  motiv_bild: wiese
   freigabe: ja
 
 - datum: 2026-10-08
@@ -110,11 +115,11 @@
   freigabe: ja
 
 - datum: 2026-10-26
-  titel: Offizieller Kooperationspartner des Kölner Studierendenwerks
+  titel: Offizielle Partnerschaft mit dem Kölner Studierendenwerk
   text: >-
-    Das Kölner Studierendenwerk und PBU Köln unterzeichnen eine Kooperationserklärung.
-    Wir bringen jetzt offiziell als Partner die Perspektive der Studierenden ein und
-    verbinden das Studierendenwerk mit Menschen und Initiativen, die helfen können.
+    Das Kölner Studierendenwerk und PBU Köln werden offiziell Partner. Wir bringen die
+    Perspektive der Studierenden ein und verbinden das Studierendenwerk mit Menschen und
+    Initiativen, die helfen können.
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto der unterschriebenen Erklärung oder gemeinsames Foto

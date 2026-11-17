@@ -31,7 +31,7 @@ body_class: start
       <dd>Einstimmiger Beschluss des Studierendenparlaments der TH Köln</dd>
       <dt>Über Köln hinaus</dt>
       <dd>Verkostung mit den Studierendenwerken in NRW im Dezember 2026</dd>
-      <dt>Plenum jede Woche</dt>
+      <dt>Plenum zweimal im Monat</dt>
       <dd>{{ site.plenum.wann }}, offen für alle</dd>
     </dl>
   </aside>
@@ -162,13 +162,16 @@ body_class: start
       <p>Was wir erreicht haben, was als Nächstes ansteht und wo wir Unterstützung brauchen. Direkt in dein Postfach.</p>
       {% include newsletter.html %}
     </div>
-    {% if site.data.mitmachen.size > 0 %}
+    </div>
+  </div>
+  {% if site.data.mitmachen.size > 0 %}
+  <div class="galerie" id="einblicke">
+    <h3>So sieht es bei uns aus</h3>
     <div class="bilderreihe">
       {% for b in site.data.mitmachen %}
       <figure><img src="{{ b.bild | relative_url }}" alt="{{ b.alt | escape }}" loading="lazy"><figcaption>{{ b.text }}</figcaption></figure>
       {% endfor %}
     </div>
-    {% endif %}
-    </div>
   </div>
+  {% endif %}
 </section>

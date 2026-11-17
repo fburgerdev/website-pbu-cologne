@@ -30,7 +30,7 @@ kontakt:
   instagram: ""          # z. B. "pbu.koeln" (ohne @). Leer = wird nicht angezeigt.
 
 plenum:
-  wann: Montags, 18 Uhr
+  wann: Erster und dritter Montag im Monat, 18 Uhr
   wo: ""               # z. B. "Raum S12, Seminargebäude, Uni Köln". Leer = wird nicht angezeigt.
   hinweis: Offen für alle. Keine Anmeldung nötig, komm einfach vorbei.
   bild: /assets/img/mitmachen/plenum-picknick.jpg   # Foto neben der Plenumsankündigung. Leer = ohne Foto.
