@@ -1,0 +1,14 @@
+# Fotos in der Bilderreihe unter "Mitmachen": wie es bei uns aussieht.
+# Drei Fotos passen in eine Reihe. Felder: bild, alt (für Screenreader), text (Bildunterschrift).
+
+- bild: /assets/img/mitmachen/strategie-treffen.jpg
+  alt: Vier von uns beim Strategie-Treffen in einer Wohnung, mit Laptop, Spielkarten und Pizza
+  text: Strategie-Treffen im Sommer 2026
+
+- bild: /assets/img/mitmachen/plenum-picknick.jpg
+  alt: Picknickdecke und unser Banner „Plant-Based Universities“ auf der Wiese an der Uni
+  text: Plenum im Sommer, auf der Wiese an der Uni
+
+- bild: /assets/img/mitmachen/plaetzchen-backen.jpg
+  alt: Gruppe beim Plätzchenbacken in einer Küche
+  text: Plätzchen backen im Dezember 2025
