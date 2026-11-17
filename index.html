@@ -76,7 +76,7 @@ body_class: start
           {% if s.kommend %}<span class="marke-kommend">Demnächst</span>{% endif %}
         </div>
         <div class="station-karte{% if site.platzhalter == false and hat_bild == false %} ohne-bild{% endif %}">
-          {% include bild.html src=s.bild alt=s.bild_alt hinweis=s.bild_hinweis motiv=s.motiv klasse="station-bild" %}
+          {% include bild.html src=s.bild alt=s.bild_alt hinweis=s.bild_hinweis motiv=s.motiv motiv_bild=s.motiv_bild klasse="station-bild" %}
           <div class="station-text">
             {% if s.freigabe == 'offen' %}<span class="marke-offen">Freigabe offen</span>{% endif %}
             <h3>{{ s.titel }}</h3>
@@ -141,28 +141,33 @@ body_class: start
     <p class="dachzeile">Mitmachen</p>
     <h2>Für Studierende, die in Systemen denken</h2>
   </header>
-  {% if site.data.mitmachen.size > 0 %}
-  <div class="bilderreihe">
-    {% for b in site.data.mitmachen %}
-    <figure><img src="{{ b.bild | relative_url }}" alt="{{ b.alt | escape }}" loading="lazy"><figcaption>{{ b.text }}</figcaption></figure>
-    {% endfor %}
-  </div>
-  {% endif %}
   <div class="zwei">
     <div class="prosa">
       <p>Bei uns geht es weniger um Infostände als um die Frage, wie sich eine Institution verändert. Wer entscheidet in einem Studierendenwerk? Welche Gremien müssen zustimmen? Was überzeugt eine Geschäftsführung, was eine Küchenleitung, was die Studierenden, die jeden Tag in der Mensa essen?</p>
       <p>Wenn dich solche Fragen reizen und du lieber an einem Hebel ziehst als an vielen kleinen, komm vorbei. Du musst nicht vegan sein und nichts mitbringen außer Interesse.</p>
+      <div class="plenum-karte{% if site.plenum.bild and site.plenum.bild != "" %} mit-bild{% endif %}">
+      {% if site.plenum.bild and site.plenum.bild != "" %}<img class="plenum-bild" src="{{ site.plenum.bild | relative_url }}" alt="{{ site.plenum.bild_alt | escape }}" loading="lazy">{% endif %}
       <div class="plenum">
         <p class="klein">Plenum</p>
         <p class="plenum-wann">{{ site.plenum.wann }}</p>
         {% if site.plenum.wo and site.plenum.wo != "" %}<p>{{ site.plenum.wo }}</p>{% endif %}
         <p class="klein">{{ site.plenum.hinweis }}</p>
       </div>
+      </div>
     </div>
+    <div class="mitmachen-rechts">
     <div class="nl-kasten" id="newsletter">
       <h3>Newsletter</h3>
       <p>Was wir erreicht haben, was als Nächstes ansteht und wo wir Unterstützung brauchen. Direkt in dein Postfach.</p>
       {% include newsletter.html %}
+    </div>
+    {% if site.data.mitmachen.size > 0 %}
+    <div class="bilderreihe">
+      {% for b in site.data.mitmachen %}
+      <figure><img src="{{ b.bild | relative_url }}" alt="{{ b.alt | escape }}" loading="lazy"><figcaption>{{ b.text }}</figcaption></figure>
+      {% endfor %}
+    </div>
+    {% endif %}
     </div>
   </div>
 </section>

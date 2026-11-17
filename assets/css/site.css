@@ -103,11 +103,18 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 .drei { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px clamp(24px, 4vw, 48px); }
 .drei > div { border-top: 3px solid var(--tinte); padding-top: 18px; }
 .drei p { color: var(--tinte-weich); margin: 0; }
-.bilderreihe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0 0 clamp(32px, 5vw, 56px); }
+.mitmachen-rechts { display: grid; gap: 22px; }
+.bilderreihe { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .bilderreihe figure { margin: 0; }
 .bilderreihe img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
-.bilderreihe figcaption { font-size: .85rem; color: var(--tinte-weich); margin-top: 8px; }
-@media (max-width: 720px) { .bilderreihe { grid-template-columns: 1fr; } }
+.bilderreihe figcaption { font-size: .8rem; line-height: 1.4; color: var(--tinte-weich); margin-top: 6px; }
+.plenum-karte { margin-top: 28px; }
+.plenum-karte.mit-bild { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); background: var(--papier-hell); border: 1px solid var(--linie); border-radius: 8px; overflow: hidden; }
+.plenum-karte.mit-bild .plenum { margin: 0; border-left: 0; padding: clamp(18px, 3vw, 28px); align-self: center; }
+.plenum-karte.mit-bild .plenum .klein:first-child { color: var(--tinte); }
+.plenum-karte.mit-bild .plenum .klein:first-child::before { content: ""; display: inline-block; width: 10px; height: 10px; background: var(--pbu-gelb); margin-right: 8px; vertical-align: 1px; }
+.plenum-bild { display: block; width: 100%; height: 100%; min-height: 200px; object-fit: cover; }
+@media (max-width: 560px) { .plenum-karte.mit-bild { grid-template-columns: 1fr; } .plenum-bild { aspect-ratio: 4 / 3; height: auto; } }
 .zwei { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
 @media (max-width: 820px) { .zwei { grid-template-columns: 1fr; } }
 
@@ -145,8 +152,9 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 /* Bilder und Platzhalter */
 .bild { margin: 0; overflow: hidden; background: var(--papier-tief); }
 .bild img { width: 100%; height: 100%; object-fit: cover; }
-.motiv { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 30% 25%, #FFFBE0 0%, var(--gelb-weich) 50%, #F5E07A 100%); }
-.motiv span { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: clamp(2.8rem, 5vw, 4rem); line-height: 1; opacity: .92; }
+.motiv { display: flex; align-items: center; justify-content: center; background-size: cover; background-position: center; background-color: var(--papier-tief); }
+.motiv-icon { display: flex; align-items: center; justify-content: center; width: 76px; height: 76px; border-radius: 50%; background: rgba(255,255,255,.88); color: var(--tinte); box-shadow: 0 2px 14px rgba(31,31,29,.12); }
+.motiv-icon svg { width: 36px; height: 36px; }
 .platzhalter { position: relative; display: flex; align-items: flex-end; background:
   repeating-linear-gradient(135deg, #ECE7DB 0 12px, #E6E0D2 12px 24px); min-height: 160px; }
 .platzhalter .platzhalter-pfeil { position: absolute; top: 50%; left: 50%; width: 38px; height: auto; transform: translate(-50%, -62%); opacity: .55; }
@@ -174,7 +182,7 @@ code { font-size: .9em; background: rgba(0,0,0,.06); padding: .1em .35em; border
 .partner-name span { display: block; font-family: var(--sans); font-size: .9rem; font-weight: 400; color: #BDB9AE; }
 
 /* Mitmachen */
-.plenum { margin-top: 28px; border-left: 4px solid var(--pbu-gelb); padding: 4px 0 4px 18px; }
+.plenum { border-left: 4px solid var(--pbu-gelb); padding: 4px 0 4px 18px; }
 .plenum p { margin: 0 0 4px; }
 .plenum .klein:first-child { text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
 .plenum-wann { font-family: var(--serif); font-size: 1.5rem; font-weight: 700; }

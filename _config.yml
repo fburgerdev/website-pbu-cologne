@@ -33,6 +33,8 @@ plenum:
   wann: Montags, 18 Uhr
   wo: ""               # z. B. "Raum S12, Seminargebäude, Uni Köln". Leer = wird nicht angezeigt.
   hinweis: Offen für alle. Keine Anmeldung nötig, komm einfach vorbei.
+  bild: /assets/img/mitmachen/plenum-picknick.jpg   # Foto neben der Plenumsankündigung. Leer = ohne Foto.
+  bild_alt: Picknickdecke und unser Banner „Plant-Based Universities“ auf der Wiese an der Uni
 
 # Newsletter. Solange "action" leer ist, zeigt die Seite das Formular deaktiviert an.
 # Einrichtung: siehe README.md, Abschnitt "Newsletter".

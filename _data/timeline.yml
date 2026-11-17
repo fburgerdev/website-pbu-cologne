@@ -10,7 +10,9 @@
 #   bild:         Pfad zum Foto, z. B. /assets/img/timeline/2026-07-16.jpg (leer = Platzhalter)
 #   bild_alt:     Bildbeschreibung für Screenreader
 #   bild_hinweis: was auf das Foto soll (nur für den Platzhalter)
-#   motiv:        Emoji auf einer gelben Kachel, solange es kein Foto gibt (z. B. "🤝")
+#   motiv:        Icon, solange es kein Foto gibt: abstimmung, spross, kochtopf, handschlag, besteck
+#                 (weitere als SVG in _includes/icons/ ablegen)
+#   motiv_bild:   weichgezeichneter Hintergrund dazu: banner, hoersaal, kstw, waffelstand, wiese
 #   beitrag:      optional, Link zu einem Beitrag unter Neuigkeiten
 #   freigabe:     ja | offen. "offen" = noch nicht mit dem KStW (bzw. den Beteiligten) abgestimmt.
 #                 Wird nur im Vorschau-Modus angezeigt.
@@ -78,7 +80,8 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto aus der Sitzung oder vom Antrag
-  motiv: "🗳️"
+  motiv: abstimmung
+  motiv_bild: hoersaal
   freigabe: ja
 
 - datum: 2026-10-22
@@ -90,7 +93,8 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Grafik oder Foto zum Projekt
-  motiv: "🌱"
+  motiv: spross
+  motiv_bild: wiese
   freigabe: ja
 
 - datum: 2026-10-22
@@ -102,7 +106,8 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto vom Kochkurs
-  motiv: "🥕"
+  motiv: kochtopf
+  motiv_bild: waffelstand
   freigabe: ja
 
 - datum: 2026-10-26
@@ -114,7 +119,8 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto der unterschriebenen Erklärung oder gemeinsames Foto
-  motiv: "🤝"
+  motiv: handschlag
+  motiv_bild: kstw
   beitrag: /neuigkeiten/2026/10/27/kooperation-koelner-studierendenwerk/
   freigabe: offen
 
@@ -128,6 +134,7 @@
   bild: ""
   bild_alt: ""
   bild_hinweis: Foto von der Verkostung (nach dem 4. Dezember)
-  motiv: "🍽️"
+  motiv: besteck
+  motiv_bild: banner
   beitrag: /neuigkeiten/2026/11/10/verkostung-studierendenwerke-nrw/
   freigabe: offen

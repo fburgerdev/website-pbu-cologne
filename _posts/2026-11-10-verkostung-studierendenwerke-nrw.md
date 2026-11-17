@@ -6,7 +6,8 @@ zusammenfassung: >-
 bild: ""
 bild_alt: ""
 bild_hinweis: Produktfoto oder Foto aus einer Mensaküche
-motiv: "🍽️"
+motiv: besteck
+motiv_bild: banner
 freigabe: offen
 ---
 

@@ -44,9 +44,9 @@ bild: /assets/img/timeline/2026-09-09.jpg
 bild_alt: Der CO₂-Teller mit Waage am Stand der Nachhaltigkeitstage
 ```
 
-Without a photo, a timeline entry or post can show an emoji on a yellow tile instead: `motiv: "🤝"`. With `platzhalter: false` (see above), an entry with neither shows no image at all.
+Without a photo, a timeline entry or post shows an icon on a soft, blurred background made from our own photos: `motiv: handschlag` plus `motiv_bild: kstw`. Icons are the SVGs in `_includes/icons/` (Lucide style, add more there); backgrounds are in `assets/img/motiv/`. With `platzhalter: false` (see above), an entry with neither shows no image at all.
 
-The photo row under "Mitmachen" (what it is like to be with us) is `_data/mitmachen.yml`, photos in `assets/img/mitmachen/`. Three fit in a row.
+The plenary photo is set in `_config.yml` (`plenum: bild:`). The small photos under the newsletter are `_data/mitmachen.yml`, photos in `assets/img/mitmachen/`, two side by side.
 
 Photos with people in them: ask the people before the site goes public.
 
