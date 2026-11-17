@@ -44,6 +44,12 @@ bild: /assets/img/timeline/2026-09-09.jpg
 bild_alt: Der CO₂-Teller mit Waage am Stand der Nachhaltigkeitstage
 ```
 
+Without a photo, a timeline entry or post can show an emoji on a yellow tile instead: `motiv: "🤝"`. With `platzhalter: false` (see above), an entry with neither shows no image at all.
+
+The photo row under "Mitmachen" (what it is like to be with us) is `_data/mitmachen.yml`, photos in `assets/img/mitmachen/`. Three fit in a row.
+
+Photos with people in them: ask the people before the site goes public.
+
 ## News and the newsletter
 
 A post is one Markdown file in `_posts/`, named `YYYY-MM-DD-slug.md`:

@@ -3,7 +3,7 @@ title: Wir sind offizieller Kooperationspartner des Kölner Studierendenwerks
 zusammenfassung: >-
   Das Kölner Studierendenwerk und PBU Köln haben eine Kooperationserklärung
   unterzeichnet. Was das heißt und wie es weitergeht.
-bild: /assets/img/timeline/2026-07-16-kstw.jpg
+bild: /assets/img/timeline/2026-10-kooperation-beitrag.jpg
 bild_alt: Drei von uns vor dem Schild des Kölner Studierendenwerks
 bild_hinweis: Foto der unterschriebenen Erklärung oder gemeinsames Foto mit dem KStW
 freigabe: offen
