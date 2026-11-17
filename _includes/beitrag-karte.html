@@ -1,7 +1,7 @@
 {%- assign p = include.beitrag -%}
 <article class="karte{% if p.freigabe == 'offen' %} offen{% endif %}">
   <a class="karte-link" href="{{ p.url | relative_url }}">
-    {% include bild.html src=p.bild alt=p.bild_alt hinweis=p.bild_hinweis motiv=p.motiv klasse="karte-bild" %}
+    {% include bild.html src=p.bild alt=p.bild_alt hinweis=p.bild_hinweis motiv=p.motiv motiv_bild=p.motiv_bild klasse="karte-bild" %}
     <div class="karte-text">
       <p class="meta"><time datetime="{{ p.date | date_to_xmlschema }}">{% include datum.html datum=p.date %}</time>{% if p.freigabe == 'offen' %} <span class="marke-offen">Freigabe offen</span>{% endif %}</p>
       <h3>{{ p.title }}</h3>
