@@ -14,7 +14,7 @@ lang: de_DE
 #  - Timeline-Einträge und Beiträge mit "freigabe: offen" werden angezeigt, gelb markiert
 # Auf false stellen, sobald PBU die Seite freigegeben hat. Dann verschwindet alles,
 # was noch "freigabe: offen" hat.
-vorschau: true
+vorschau: false
 
 # Nur im Vorschau-Modus wirksam. false = Screenshot-Ansicht: kein Banner, keine gelben
 # Rahmen und "Freigabe offen"-Marken, aber alle Einträge sichtbar und weiter noindex.

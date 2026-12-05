@@ -64,7 +64,7 @@
   bild: ""
   motiv: gebaeude
   motiv_bild: kstw
-  freigabe: offen
+  freigabe: ja
 
 - datum: 2026-09-09
   titel: Stand bei den Nachhaltigkeitstagen der Uni Köln
@@ -127,7 +127,7 @@
   motiv: handschlag
   motiv_bild: kstw
   beitrag: /neuigkeiten/2026/10/27/kooperation-koelner-studierendenwerk/
-  freigabe: offen
+  freigabe: ja
 
 - datum: 2026-12-04
   kommend: true
