@@ -6,7 +6,7 @@ zusammenfassung: >-
 bild: /assets/img/timeline/2026-10-kooperation-beitrag.jpg
 bild_alt: Drei von uns vor dem Schild des Kölner Studierendenwerks
 bild_hinweis: Foto der unterschriebenen Erklärung oder gemeinsames Foto mit dem KStW
-freigabe: offen
+freigabe: ja
 ---
 
 Das Kölner Studierendenwerk (KStW) und Plant-Based Universities Köln sind jetzt offiziell Partner.
