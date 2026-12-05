@@ -130,16 +130,15 @@
   freigabe: ja
 
 - datum: 2026-12-04
-  kommend: true
   titel: Verkostung für die Studierendenwerke in NRW
   text: >-
-    In der Mensa am Aasee in Münster testen wir mit den Gastronomieleitungen der
-    NRW-Studierendenwerke pflanzliche Proteinprodukte: elf Produkte in fünf Gerichten,
-    gekocht so, wie es eine Großküche auch tun würde.
+    In der Mensa am Aasee in Münster testen die Gastronomieleitungen der
+    NRW-Studierendenwerke mit uns pflanzliche Proteinprodukte: elf Produkte in fünf
+    Gerichten, gekocht so, wie es eine Großküche auch tun würde.
   bild: ""
   bild_alt: ""
-  bild_hinweis: Foto von der Verkostung (nach dem 4. Dezember)
+  bild_hinweis: Foto von der Verkostung
   motiv: besteck
   motiv_bild: banner
   beitrag: /neuigkeiten/2026/11/10/verkostung-studierendenwerke-nrw/
-  freigabe: offen
+  freigabe: ja
