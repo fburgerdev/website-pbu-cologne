@@ -27,9 +27,8 @@
     Eine Handvoll Studierender gründet die Kölner Gruppe von Plant-Based Universities
     und startet mit einem Auftakttraining. Von Anfang an suchen wir das Gespräch mit dem
     Kölner Studierendenwerk, das die Mensen betreibt.
-  bild: ""
-  motiv: flagge
-  motiv_bild: banner
+  bild: /assets/img/timeline/2025-10-auftakttraining.jpg
+  bild_alt: Sechs von uns beim Auftakttraining in einer Bibliothek, mit Flyern anderer Kampagnen
   freigabe: ja
 
 - datum: 2025-12-01
@@ -38,9 +37,8 @@
   text: >-
     An unserem Stand verschenken wir pflanzliche Waffeln und kommen so mit vielen
     Studierenden ins Gespräch über das Essen in der Mensa.
-  bild: ""
-  motiv: keks
-  motiv_bild: waffelstand
+  bild: /assets/img/timeline/2025-12-waffeln.jpg
+  bild_alt: Drei von uns am Waffelstand mit dem gelben Banner von Plant-Based Universities
   freigabe: ja
 
 - datum: 2026-05-01
@@ -50,9 +48,8 @@
     Bei einem offenen Abend mit einem Gast von Plant-Based Universities stellen wir die
     internationale Bewegung vor: Studierende, die an Hochschulen in ganz Europa für
     pflanzliche Mensen arbeiten. Danach geht es darum, wie das in Köln aussehen kann.
-  bild: ""
-  motiv: praesentation
-  motiv_bild: hoersaal
+  bild: /assets/img/timeline/2026-05-infoabend.jpg
+  bild_alt: Vortrag im Hörsaal vor vollen Reihen, auf der Leinwand die Bilanz von Plant-Based Universities
   freigabe: ja
 
 - datum: 2026-07-16
@@ -61,9 +58,8 @@
     Vor Mitgliedern des Verwaltungsrats, dem Gremium, in dem Hochschulen, Studierende und
     Beschäftigte zusammensitzen, stellen wir vor, warum eine pflanzliche Hochschulgastronomie
     sinnvoll ist und was andere Studierendenwerke schon zeigen.
-  bild: ""
-  motiv: gebaeude
-  motiv_bild: kstw
+  bild: /assets/img/timeline/2026-07-16-kstw.jpg
+  bild_alt: Drei von uns vor dem Schild des Kölner Studierendenwerks
   freigabe: ja
 
 - datum: 2026-09-09
@@ -72,9 +68,8 @@
     Unser CO₂-Teller: Besucherinnen und Besucher stellen sich aus Karten ein Mittagessen
     zusammen, legen es auf die Waage und sehen, wie viel CO₂ es verursacht, gemessen an
     dem, was pro Mahlzeit in einem klimaverträglichen Ernährungssystem drin ist.
-  bild: ""
-  motiv: waage
-  motiv_bild: wiese
+  bild: /assets/img/timeline/2026-09-09-nachhaltigkeitstage.jpg
+  bild_alt: Unser Stand mit Teller, Waage und Essenskarten, ein Besucher im Gespräch
   freigabe: ja
 
 - datum: 2026-10-08
